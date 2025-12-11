@@ -21,7 +21,7 @@
     "@trpc/react-query": "^11.6.0",
     "@trpc/server": "^11.6.0",
     "fast-json-patch": "^3.1.1",
-    "next": "15.5.6",
+    "next": "15.5.7",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "zod": "^4.1.12"
